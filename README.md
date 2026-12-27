@@ -1,2 +1,3 @@
-# NeuroFive-Machine-Learning-Internship
-6-Week Machine Learning Internship at NeuroFive Solutions | Projects, notebooks, and reports
+This repository contains all work completed during my 6-week remote Machine Learning Internship at NeuroFive Solutions.
+
+Week 1: Data Cleaning & Data Quality Audit on the Ames Housing dataset.
